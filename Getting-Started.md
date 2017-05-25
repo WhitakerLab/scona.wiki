@@ -16,4 +16,9 @@ Brain Networks In Python is written in python3 and depends on the following pyth
     * argparse
     * textwrap
 
-If you're using anaconda note that python-louvain is not available as a conda package but can be pip installed.
+If you're using anaconda note that python-louvain is not available as a conda package but can be pip installed. See the [python software guide](https://packaging.python.org/installing/) for general information on installing python packages.
+
+## Data
+
+If you want to try any of the programs out, there is some example data in the exemplary_brains folder that you are welcome to use.  
+Where does it come from? It comes from the lovely [NSPN_WhitakerVertes_PNAS2016](https://github.com/KirstieJane/NSPN_WhitakerVertes_PNAS2016/) repository, created to share the data and analysis code to reproduce 'Adolescence is associated with genomically patterned consolidation of the hubs of the human brain connectome' [doi: 10.1073/pnas.1601745113](http://dx.doi.org/10.1073/pnas.1601745113)
