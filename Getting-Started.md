@@ -5,7 +5,8 @@ Brain Networks In Python is written in python3 and depends on the following pyth
 * [numpy](https://pypi.python.org/pypi/numpy/1.13.0rc1)
 * [pandas](https://pypi.python.org/pypi/pandas/0.20.1)
 * [matplotlib](https://matplotlib.org/users/installing.html)
-* [networkx](https://pypi.python.org/pypi/networkx/1.11)
+* [networkx version == 1.9](https://pypi.python.org/pypi/networkx/1.19)
+  Brain Networks In Python does not (yet) suppoty networkx version 2
 * [community/python-louvain](https://pypi.python.org/pypi/python-louvain/0.6) (pip install python-louvain if you use pip)
 * [seaborn](https://pypi.python.org/pypi/seaborn/) 
 * From the Python Standard Library
